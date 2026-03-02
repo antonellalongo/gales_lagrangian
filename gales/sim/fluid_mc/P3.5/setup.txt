@@ -1,0 +1,62 @@
+fluid_mesh_file   mesh_192core.txt
+dim               2
+delta_t           0.01
+final_time        100000
+restart           F
+restart_time      2267.4  
+n_max_it          3
+print_freq        10
+
+ls_solver         Flexible GMRES
+ls_precond        ILU
+ls_rel_res_tol    1.e-9
+ls_maxsubspace    300
+ls_maxrestarts    5
+ls_maxiters      -1
+ls_fill           1
+
+adaptive_time_step    F
+dt_min                0.01
+dt_max                0.5
+N                     10
+CFL                   1
+
+steady_state                F
+tau_non_diag_comp_2001      T
+tau_non_diag_comp_2019      F
+tau_diag_incomp_2007        F
+tau_diag_2014               F
+dc_2006                     T
+dc_sharp                    2.0 
+dc_scale_fact               1.0
+
+isothermal                     F    
+incompressibility_correction   T
+moving_mesh                    F        
+
+Generalized_alpha_method      F
+rho_inf                       0.5
+constant_v                    T
+zero_a                        F
+
+
+postprocessing_path /qnap/storage_new/simulations/P3.5/
+
+pp_start_time  0.0
+pp_final_time  5340.0
+pp_delta_t     1
+
+pp_rho               T
+pp_mu                F
+pp_cp                F
+pp_cv                F
+pp_alpha             F
+pp_beta              F
+pp_sound_speed       F
+pp_kappa             F
+pp_vf_g              T     
+
+    
+
+
+

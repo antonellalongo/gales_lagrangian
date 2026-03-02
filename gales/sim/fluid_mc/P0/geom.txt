@@ -1,0 +1,25 @@
+     
+       lch        F
+       min_lch_x  -4000
+       max_lch_x  4000
+       min_lch_y  -9000
+       max_lch_y  -8000
+       dx_lch  500
+       dy_lch  500
+        
+       uch         F
+       min_uch_x  -400
+       max_uch_x  400
+       min_uch_y  -3400
+       max_uch_y  -3000
+       dx_uch  10
+       dy_uch  10
+        
+       cond        T
+       min_cond_x  -10
+       max_cond_x  10
+       min_cond_y  -3900
+       max_cond_y  -3400
+       dx_cond  2
+       dy_cond  10
+ 
